@@ -34,8 +34,8 @@ Este repositório documenta a prática de auditoria de credenciais e análise de
 
 Para os testes iniciais nos serviços FTP e Web, foram geradas listas customizadas contendo usuários padrão e senhas fracas comuns em ambientes legados:
 
-```bash
 echo -e "user\nmsfadmin\nadmin\nroot\nadmin123\nadminadmin\nuseradmin\nUser\nAdmin\nUserAdmin" > users.txt
+
 echo -e "123456\npassword\nqwerty\nmsfadmin\nAdmin123\nUser123" > pass.txt
 
 ### 2. Auditoria no Serviço FTP
